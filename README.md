@@ -29,3 +29,7 @@ export MODEL_ACCESS_SKILL="$PWD/skills/model-access"
 用户数据默认存放在 `~/.config/model-access/`。通过 `--registry` 或 `MODEL_ACCESS_REGISTRY` 选择其他数据目录。真实配置和凭据保存在仓库外，测试使用随包示例和临时文件。
 
 [配置与账号接入](skills/model-access/references/setup.md) · [配置格式](skills/model-access/references/schema.md)
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。该协议提供类似 MIT 的授权，但不向 Anthropic, PBC、其关联方及协议列明的其他排除对象授予权利。
