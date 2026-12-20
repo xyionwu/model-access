@@ -1,0 +1,33 @@
+schema_version: 1
+accesses:
+  example-api:
+    provider: example
+    kind: api
+    endpoint: https://models.example.invalid/v1
+    protocol: openai-chat-completions
+    credential:
+      env: RECIPE_EXAMPLE_API_KEY
+  example-backup:
+    provider: example-backup
+    kind: api
+    endpoint: https://backup.example.invalid/v1
+    protocol: openai-chat-completions
+    credential:
+      env: RECIPE_BACKUP_API_KEY
+  codex-subscription:
+    provider: openai
+    kind: native-runtime
+    runtime: codex
+    account_profile: local-subscription
+  cfuse-account:
+    provider: cfuse
+    kind: native-runtime
+    runtime: cfuse
+    account_profile: local-cfuse
+  example-responses:
+    provider: example
+    kind: api
+    endpoint: https://models.example.invalid/v1
+    protocol: openai-responses
+    credential:
+      env: RECIPE_EXAMPLE_API_KEY

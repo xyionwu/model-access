@@ -1,0 +1,40 @@
+schema_version: 1
+id: example-solver
+selection:
+  strategy: fixed
+  route: responses
+routes:
+  api:
+    access: example-api
+    model: example-model
+    developments:
+      high:
+        parameters:
+          reasoning_effort: high
+          max_tokens: 8192
+      low:
+        parameters:
+          reasoning_effort: low
+          max_tokens: 4096
+      task-defaults:
+        parameters: {}
+  backup:
+    access: example-backup
+    model: example-model
+    developments:
+      task-defaults:
+        parameters: {}
+  responses:
+    access: example-responses
+    model: example-model
+    developments:
+      high:
+        parameters:
+          reasoning_effort: high
+          max_tokens: 8192
+      low:
+        parameters:
+          reasoning_effort: low
+          max_tokens: 4096
+      task-defaults:
+        parameters: {}

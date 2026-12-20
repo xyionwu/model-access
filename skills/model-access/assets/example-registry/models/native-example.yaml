@@ -1,0 +1,18 @@
+schema_version: 1
+id: native-example
+selection:
+  strategy: fixed
+  route: codex
+routes:
+  codex:
+    access: codex-subscription
+    model: example-model
+    developments:
+      default:
+        parameters: {}
+  cfuse:
+    access: cfuse-account
+    model: example-model
+    developments:
+      default:
+        parameters: {}
